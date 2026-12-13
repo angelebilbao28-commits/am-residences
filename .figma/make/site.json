@@ -1,0 +1,10 @@
+{
+  "description": "Discover and reserve your dream home effortlessly with a user-friendly platform that showcases properties tailored to your preferences.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
